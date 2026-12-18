@@ -9,7 +9,7 @@ venv/
 env/
 
 # Saved models (can be large; we will decide later what to publish)
-models/*.joblib
+**/models/*.joblib
 
 # System files
 .DS_Store
