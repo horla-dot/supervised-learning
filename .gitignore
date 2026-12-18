@@ -1,0 +1,16 @@
+# Jupyter backups and Python clutter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Saved models (can be large; we will decide later what to publish)
+models/*.joblib
+
+# System files
+.DS_Store
+Thumbs.db
